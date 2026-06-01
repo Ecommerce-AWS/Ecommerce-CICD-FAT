@@ -1,4 +1,4 @@
-﻿# Ecommerce-CICD-FAT
+# Ecommerce-CICD-FAT
 
 Environment-specific CI/CD repo.
 
